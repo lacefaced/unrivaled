@@ -8,7 +8,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Washington Mystics",
     "profile": "https://www.unrivaled.basketball/player/shakira-austin-3z8uacbqmewp",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/shakira-austin/images/2027/rose-headshot.1793838163956.webp"
+    "headshot": "/assets/image/3492bd76e745a73fad7f0dbe45913cadad2b69edb388c69856ff1ee762aa4a2b.png"
   },
   {
     "id": "monique-billings-3i2p8x364hv1",
@@ -19,7 +19,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Indiana Fever",
     "profile": "https://www.unrivaled.basketball/player/monique-billings-3i2p8x364hv1",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/monique-billings/images/2027/breeze-headshot.1793838163956.webp"
+    "headshot": "/assets/image/74c53cc6181e5afd8551f76b7166d5cc91510485829124883a8f291da0cc82a0.png"
   },
   {
     "id": "cameron-brink-9z9kphgbukqm",
@@ -30,7 +30,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Los Angeles Sparks",
     "profile": "https://www.unrivaled.basketball/player/cameron-brink-9z9kphgbukqm",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/cameron-brink/images/2027/hive-headshot.1793838163956.webp"
+    "headshot": "/assets/image/389577a25ddd801854f796115ef440710ab63a087ef8eaf757c5edc2c0877120.png"
   },
   {
     "id": "paige-bueckers-osz1lblmgodi",
@@ -41,7 +41,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Dallas Wings",
     "profile": "https://www.unrivaled.basketball/player/paige-bueckers-osz1lblmgodi",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/paige-bueckers/images/2027/breeze-headshot.1793838163956.webp"
+    "headshot": "/assets/image/32013992f12556ab3268ed685f7aed4dfe8be62800455faa837a8c433cd1ed27.png"
   },
   {
     "id": "rae-burrell-2pg47b3qi9z6",
@@ -52,7 +52,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Los Angeles Sparks",
     "profile": "https://www.unrivaled.basketball/player/rae-burrell-2pg47b3qi9z6",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/rae-burrell/images/2027/hive-headshot.1793838163956.webp"
+    "headshot": "/assets/image/b397787cec6d7b2f7d922e139d35438be89cff93549d3c8b168b3ca8a4d9f6f3.png"
   },
   {
     "id": "veronica-burton-1zy3eeoe1a2m",
@@ -63,7 +63,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Golden State Valkyries",
     "profile": "https://www.unrivaled.basketball/player/veronica-burton-1zy3eeoe1a2m",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/veronica-burton/images/2027/mist-headshot.1793838163956.webp"
+    "headshot": "/assets/image/a9ecba252e576cd284af686848c06d385ce7ad73d36053fe7fcdb6375cd316d4.png"
   },
   {
     "id": "jordin-canada-t38wmgweal5r",
@@ -74,7 +74,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Atlanta Dream",
     "profile": "https://www.unrivaled.basketball/player/jordin-canada-t38wmgweal5r",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/jordin-canada/images/2027/vinyl-headshot.1793838163956.webp"
+    "headshot": "/assets/image/4cb8caa16bbce4e646fb290a1427a3605fb9fe282e09c622d613e501a68a50cb.png"
   },
   {
     "id": "bridget-carleton-vwkebljbwhyb",
@@ -85,7 +85,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Portland Fire",
     "profile": "https://www.unrivaled.basketball/player/bridget-carleton-vwkebljbwhyb",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/bridget-carleton/images/2027/mist-headshot.1793838163956.webp"
+    "headshot": "/assets/image/89b43dce53e45212a6d995f65c23db631300a7273137fd1ccfd93b34e16cebb6.png"
   },
   {
     "id": "dijonai-carrington-pcmzjnqrhipe",
@@ -96,7 +96,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Chicago Sky",
     "profile": "https://www.unrivaled.basketball/player/dijonai-carrington-pcmzjnqrhipe",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/dijonai-carrington/images/2027/breeze-headshot.1793838163956.webp"
+    "headshot": "/assets/image/628a35a007e0dcbcedbf7d8d3fae7098c2e55c08080f3e3585be14541196cb73.png"
   },
   {
     "id": "kaila-charles-n6wl5unyq5ct",
@@ -118,7 +118,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Golden State Valkyries",
     "profile": "https://www.unrivaled.basketball/player/kaitlyn-chen-228eqzgjykl3",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/kaitlyn-chen/images/2027/breeze-headshot.1793838163956.webp"
+    "headshot": "/assets/image/369f1984c4da0a0088d10e744b7681379a14b7dfe8fae46c73b2d419a0b282b4.png"
   },
   {
     "id": "sonia-citron-9e602707s6ru",
@@ -129,7 +129,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Washington Mystics",
     "profile": "https://www.unrivaled.basketball/player/sonia-citron-9e602707s6ru",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/sonia-citron/images/2027/hive-headshot.1793838163956.webp"
+    "headshot": "/assets/image/7c4ece4f706a79d1b8c874e8889eef4b7f44daba4d3e8c742f34659239fd5c70.png"
   },
   {
     "id": "natasha-cloud-pwrq626gh7a3",
@@ -140,7 +140,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Chicago Sky",
     "profile": "https://www.unrivaled.basketball/player/natasha-cloud-pwrq626gh7a3",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/natasha-cloud/images/2027/phantom-headshot.1793838163956.webp"
+    "headshot": "/assets/image/66096013cae0a1786baa3e40aa9656e3212102835d39917e7e258d7371208c30.png"
   },
   {
     "id": "napheesa-collier-bcggk95vccg5",
@@ -151,7 +151,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Minnesota Lynx",
     "profile": "https://www.unrivaled.basketball/player/napheesa-collier-bcggk95vccg5",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/napheesa-collier/images/2027/lunar-owls-headshot.1793838163956.webp"
+    "headshot": "/assets/image/fc6fb968981e0ef47aea1cf676e2f8ace25477bcfcf58ee7774725384f32b4b6.png"
   },
   {
     "id": "kahleah-copper-2k18gfn8wsmb",
@@ -162,7 +162,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Phoenix Mercury",
     "profile": "https://www.unrivaled.basketball/player/kahleah-copper-2k18gfn8wsmb",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/kahleah-copper/images/2027/breeze-headshot.1793838163956.webp"
+    "headshot": "/assets/image/d5fe4e50e16ea23ac3025dbdf0e396893ca59a2f1384c3f464a58b77dd9bfe1f.png"
   },
   {
     "id": "skylar-diggins-rkjud3az38vq",
@@ -173,7 +173,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Chicago Sky",
     "profile": "https://www.unrivaled.basketball/player/skylar-diggins-rkjud3az38vq",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/skylar-diggins/images/2027/lunar-owls-headshot.1793838163956.webp"
+    "headshot": "/assets/image/b973246e31f84941d86fc8292f656541001b0b1f39f51873034df384d21461b5.png"
   },
   {
     "id": "aaliyah-edwards-vuytsg7bv3o1",
@@ -184,7 +184,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "",
     "profile": "https://www.unrivaled.basketball/player/aaliyah-edwards-vuytsg7bv3o1",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/aaliyah-edwards/images/2027/phantom-headshot.1793838163956.webp"
+    "headshot": "/assets/image/029e4442064a5f4b447f68ab2ebbc6b3ef7a0aa56134991d25bb50872fe2116e.png"
   },
   {
     "id": "temi-fagbenle-jofrbvhakq4h",
@@ -195,7 +195,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Toronto Tempo",
     "profile": "https://www.unrivaled.basketball/player/temi-fagbenle-jofrbvhakq4h",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/temi-fagbenle/images/2027/lunar-owls-headshot.1793838163956.webp"
+    "headshot": "/assets/image/e5853aa795a5bf84cf4849faaf211d753dffc0a71bd32c18819d60803bb0e270.png"
   },
   {
     "id": "chelsea-gray-r6go6kmzp23j",
@@ -206,7 +206,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Las Vegas Aces",
     "profile": "https://www.unrivaled.basketball/player/chelsea-gray-r6go6kmzp23j",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/chelsea-gray/images/2027/rose-headshot.1793838163956.webp"
+    "headshot": "/assets/image/9a47e10b6057a9b8d553fd1e16b4df214bb5bbef6d33d269760da34d62792994.png"
   },
   {
     "id": "allisha-gray-5df4bg3v8c9g",
@@ -217,7 +217,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Atlanta Dream",
     "profile": "https://www.unrivaled.basketball/player/allisha-gray-5df4bg3v8c9g",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/allisha-gray/images/2027/vinyl-headshot.1793838163956.webp"
+    "headshot": "/assets/image/a575c5f16f1bd86269d2135ae0a282690a78651e50b47ca6c705ef41c2eae47c.png"
   },
   {
     "id": "brittney-griner-d1eqm09591g4",
@@ -239,7 +239,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Los Angeles Sparks",
     "profile": "https://www.unrivaled.basketball/player/dearica-hamby-4prx3vxu62om",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/dearica-hamby/images/2027/vinyl-headshot.1793838163956.webp"
+    "headshot": "/assets/image/9b26283ed84f28529ab3f257d7e098b4b7997152b0f001b25ab293207b9879bc.png"
   },
   {
     "id": "isabelle-harrison-2nlgoan6wqjw",
@@ -250,7 +250,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Toronto Tempo",
     "profile": "https://www.unrivaled.basketball/player/isabelle-harrison-2nlgoan6wqjw",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/isabelle-harrison/images/2027/mist-headshot.1793838163956.webp"
+    "headshot": "/assets/image/0c4f29ca512c117c2136f3a203b8236c1381ad3b54a47b2381b0491f14938a38.png"
   },
   {
     "id": "tiffany-hayes-pfchl0hhtbmu",
@@ -261,7 +261,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Golden State Valkyries",
     "profile": "https://www.unrivaled.basketball/player/tiffany-hayes-pfchl0hhtbmu",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/tiffany-hayes/images/2027/phantom-headshot.1793838163956.webp"
+    "headshot": "/assets/image/9590ac5da062412dc9c9f074b5f2a6ce4008fff649c24da4149067bc2acd89ca.png"
   },
   {
     "id": "natisha-hiedeman-okjofgwlkna9",
@@ -272,7 +272,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Seattle Storm",
     "profile": "https://www.unrivaled.basketball/player/natisha-hiedeman-okjofgwlkna9",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/natisha-hiedeman/images/2027/hive-headshot.1793838163956.webp"
+    "headshot": "/assets/image/c621c569127be837a21941a389c8c8aa0f52e03e1ee0e67d2999c246f02e0d12.png"
   },
   {
     "id": "naz-hillmon-06yn0bxvvzhx",
@@ -283,7 +283,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Atlanta Dream",
     "profile": "https://www.unrivaled.basketball/player/naz-hillmon-06yn0bxvvzhx",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/naz-hillmon/images/2027/hive-headshot.1793838163956.webp"
+    "headshot": "/assets/image/a5d8b2d87be2e65246111d010b7d3c1c7f103f560123fec48107942cf5be9277.png"
   },
   {
     "id": "rhyne-howard-4oadwt7gp636",
@@ -294,7 +294,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Atlanta Dream",
     "profile": "https://www.unrivaled.basketball/player/rhyne-howard-4oadwt7gp636",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/rhyne-howard/images/2027/vinyl-headshot.1793838163956.webp"
+    "headshot": "/assets/image/710526e5763911ab6130d77ef45e8b94ba690b01ddf8482ee003cfcecc5d836e.png"
   },
   {
     "id": "lexie-hull-bh6vgd8htw6a",
@@ -305,7 +305,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Indiana Fever",
     "profile": "https://www.unrivaled.basketball/player/lexie-hull-bh6vgd8htw6a",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/lexie-hull/images/2027/rose-headshot.1793838163956.webp"
+    "headshot": "/assets/image/171781999f0d9cff083978309efdcbf6869aa936e60f88d03812b03957fd4195.png"
   },
   {
     "id": "aziaha-james-qkhnkbzlf4j2",
@@ -316,7 +316,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Dallas Wings",
     "profile": "https://www.unrivaled.basketball/player/aziaha-james-qkhnkbzlf4j2",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/aziaha-james/images/2027/rose-headshot.1793838163956.webp"
+    "headshot": "/assets/image/89ff3e9123e9495d66a90015172ba37b22c2d46f6a09707066bd45e3cf956303.png"
   },
   {
     "id": "gabriela-jaquez-4v5devkr83k6",
@@ -338,7 +338,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "New York Liberty",
     "profile": "https://www.unrivaled.basketball/player/marine-johannes-0z40b9zire54",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/marine-johannes/images/2027/laces-headshot.1793838163956.webp"
+    "headshot": "/assets/image/f0b10890bee6772d5a2bd829cfe7006f323bb6d00372f7f8e58ca216da875142.png"
   },
   {
     "id": "flaujae-johnson-2j3q3ows2dkl",
@@ -349,7 +349,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Seattle Storm",
     "profile": "https://www.unrivaled.basketball/player/flaujae-johnson-2j3q3ows2dkl",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/flaujae-johnson/images/2027/vinyl-headshot.1793838163956.webp"
+    "headshot": "/assets/image/0baa6783eb3670b5e92c20d60e70ccde9dde5fa48b0f9fef746b82b88d132de8.png"
   },
   {
     "id": "raven-johnson-0i2mc00o32bl",
@@ -382,7 +382,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Toronto Tempo",
     "profile": "https://www.unrivaled.basketball/player/marina-mabrey-fj1hf0z16u7d",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/marina-mabrey/images/2027/lunar-owls-headshot.1793838163956.webp"
+    "headshot": "/assets/image/4b3307806f133da06ffe8c472df1c65525b4f20e136c98ac6dec7a64bff51b72.png"
   },
   {
     "id": "dominique-malonga-15pjdtbbffgx",
@@ -393,7 +393,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Seattle Storm",
     "profile": "https://www.unrivaled.basketball/player/dominique-malonga-15pjdtbbffgx",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/dominique-malonga/images/2027/breeze-headshot.1793838163956.webp"
+    "headshot": "/assets/image/7aee107d2aa65728eafa8b44857338bc177274082fb7a192b251bc6be1310e55.png"
   },
   {
     "id": "kayla-mcbride-8jp766iviaj1",
@@ -404,7 +404,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Minnesota Lynx",
     "profile": "https://www.unrivaled.basketball/player/kayla-mcbride-8jp766iviaj1",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/kayla-mcbride/images/2027/phantom-headshot.1793838163956.webp"
+    "headshot": "/assets/image/b320a9da77cb85359a59d5733c525a423e8d6673126b47a0e8aafb74acb4f89d.png"
   },
   {
     "id": "olivia-miles-t56qpvaq0ryv",
@@ -415,7 +415,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Minnesota Lynx",
     "profile": "https://www.unrivaled.basketball/player/olivia-miles-t56qpvaq0ryv",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/olivia-miles/images/2027/hive-headshot.1793838163956.webp"
+    "headshot": "/assets/image/9ef2589d6670d8214fa2f38de857f83834bb8ce23b11300ec7fd39531a315df2.png"
   },
   {
     "id": "aneesah-morrow-iwx9hxzuk8kj",
@@ -426,7 +426,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Toronto Tempo",
     "profile": "https://www.unrivaled.basketball/player/aneesah-morrow-iwx9hxzuk8kj",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/aneesah-morrow/images/2027/vinyl-headshot.1793838163956.webp"
+    "headshot": "/assets/image/f9440e3e0ad7cf87efbaadaa25ff2ec1f99d3547b50cbaa48687a2c3c55daa75.png"
   },
   {
     "id": "olivia-nelson-ododa-ltnm91aads2i",
@@ -448,7 +448,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Dallas Wings",
     "profile": "https://www.unrivaled.basketball/player/arike-ogunbowale-r9p1g69osavq",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/arike-ogunbowale/images/2027/mist-headshot.1793838163956.webp"
+    "headshot": "/assets/image/447e99a8f1e16f0c3496113aadd597baba7e34e56c3f9b7f0d67eebdd60bb408.png"
   },
   {
     "id": "kelsey-plum-trxk8xrmxs29",
@@ -459,7 +459,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Phoenix Mercury",
     "profile": "https://www.unrivaled.basketball/player/kelsey-plum-trxk8xrmxs29",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/kelsey-plum/images/2027/phantom-headshot.1793838163956.webp"
+    "headshot": "/assets/image/ed9ffecfebb0d07845cf7d60f7166111137c9aa3d34164d91f3dee5a1ddbaec5.png"
   },
   {
     "id": "kiki-rice-wzl0620iift5",
@@ -470,7 +470,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Toronto Tempo",
     "profile": "https://www.unrivaled.basketball/player/kiki-rice-wzl0620iift5",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/kiki-rice/images/2027/mist-headshot.1793838163956.webp"
+    "headshot": "/assets/image/2ccc75924871b779cee19e551fb4186d06aaf20076f2e59fa3eae2ebdfd8f8d2.png"
   },
   {
     "id": "satou-sabally-0ygbxjbwjcpd",
@@ -481,7 +481,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "New York Liberty",
     "profile": "https://www.unrivaled.basketball/player/satou-sabally-0ygbxjbwjcpd",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/satou-sabally/images/2027/laces-headshot.1793838163956.webp"
+    "headshot": "/assets/image/d32f08024779154aec34fea216ea6caa9908daff1de07b243440c90954252050.png"
   },
   {
     "id": "jessica-shepard-756yb020vyet",
@@ -492,7 +492,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Dallas Wings",
     "profile": "https://www.unrivaled.basketball/player/jessica-shepard-756yb020vyet",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/jessica-shepard/images/2027/laces-headshot.1793838163956.webp"
+    "headshot": "/assets/image/b5136328c7a060c98e94ee807fc3fac7647a2fd0116c390a823fbe32307633d1.png"
   },
   {
     "id": "maddy-siegrist-2b11qo1xprtv",
@@ -503,7 +503,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Dallas Wings",
     "profile": "https://www.unrivaled.basketball/player/maddy-siegrist-2b11qo1xprtv",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/maddy-siegrist/images/2027/laces-headshot.1793838163956.webp"
+    "headshot": "/assets/image/b4263560fbdd8154bd5cc6d40f2a372ac2b3b62993789033f4be49b144f8b072.png"
   },
   {
     "id": "breanna-stewart-lqj6yuo4sk42",
@@ -514,7 +514,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "New York Liberty",
     "profile": "https://www.unrivaled.basketball/player/breanna-stewart-lqj6yuo4sk42",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/breanna-stewart/images/2027/mist-headshot.1793838163956.webp"
+    "headshot": "/assets/image/17ed3920381698df823877d7205bc055c234e4a80cd3891922158f76916a89d7.png"
   },
   {
     "id": "brittney-sykes-5r0ujro9gsjp",
@@ -525,7 +525,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Toronto Tempo",
     "profile": "https://www.unrivaled.basketball/player/brittney-sykes-5r0ujro9gsjp",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/brittney-sykes/images/2027/rose-headshot.1793838163956.webp"
+    "headshot": "/assets/image/a506ad0220b4d11eaeeb0cb47b3e558b9cd292ce6046495c2c853a143d2af866.png"
   },
   {
     "id": "sydney-taylor-dly9mrswsxoo",
@@ -536,7 +536,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Chicago Sky",
     "profile": "https://www.unrivaled.basketball/player/sydney-taylor-dly9mrswsxoo",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/sydney-taylor/images/2027/lunar-owls-headshot.1793838163956.webp"
+    "headshot": "/assets/image/5c7d1a0072a667e65fd01df72350818bcb288f04a1190fb97a0c41f0c989585a.png"
   },
   {
     "id": "kayla-thornton-mu518tg49vul",
@@ -547,7 +547,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Golden State Valkyries",
     "profile": "https://www.unrivaled.basketball/player/kayla-thornton-mu518tg49vul",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/kayla-thornton/images/2027/rose-headshot.1793838163956.webp"
+    "headshot": "/assets/image/27635ac92083c9f897c025519a106d899682192fb32c154d1d6c16efaa484364.png"
   },
   {
     "id": "courtney-williams-v723cso81wi3",
@@ -558,7 +558,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Minnesota Lynx",
     "profile": "https://www.unrivaled.basketball/player/courtney-williams-v723cso81wi3",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/courtney-williams/images/2027/lunar-owls-headshot.1793838163956.webp"
+    "headshot": "/assets/image/5093cb56a2d089f7c143532f43d3c2dc08e0c1b714af011fd2cabb56f07c4a1e.png"
   },
   {
     "id": "gabby-williams-8qyinsyrymnw",
@@ -569,7 +569,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Golden State Valkyries",
     "profile": "https://www.unrivaled.basketball/player/gabby-williams-8qyinsyrymnw",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/gabby-williams/images/2027/laces-headshot.1793838163956.webp"
+    "headshot": "/assets/image/02f73d7a681471b264e0f7bdc549ef63f95bfe5a04908f54d8486c6e2962f170.png"
   },
   {
     "id": "jackie-young-cbba3mtca702",
@@ -580,7 +580,7 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Las Vegas Aces",
     "profile": "https://www.unrivaled.basketball/player/jackie-young-cbba3mtca702",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/jackie-young/images/2027/laces-headshot.1793838163956.webp"
+    "headshot": "/assets/image/eb40a40fcfb15ed4103ec116edf27b634243f18fa7befa2f9d32fcf200369000.png"
   },
   {
     "id": "li-yueru-biqged5f7r22",
@@ -591,6 +591,6 @@ const allPlayers = [
     "jersey": "",
     "wnbaTeam": "Dallas Wings",
     "profile": "https://www.unrivaled.basketball/player/li-yueru-biqged5f7r22",
-    "headshot": "https://pub-ad8cc693759b4b55a181a76af041efa0.r2.dev/players/li-yueru/images/2027/phantom-headshot.1793838163956.webp"
+    "headshot": "/assets/image/6da363e9dd7c97277b0f91de71610bab6d558e74105ce07eb55fa8241fd14d06.png"
   }
 ];
